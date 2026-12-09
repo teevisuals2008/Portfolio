@@ -3,184 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tee Visuals — independent graphic designer creating distinctive brand identities and campaign visuals.">
-  <title>TEE VISUALS — Independent Graphic Designer</title>
+  <title>Project — Tee Visuals</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="home-page">
+<body>
   <header class="nav-wrap">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Tee Visuals home">
-        <img class="brand-logo" src="tee-visuals-logo.png" alt="">
-        <span>TEE VISUALS</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-      <div class="nav-links">
-        <a class="active" href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a class="nav-cta" href="#contact">Let's talk <i class="fa-solid fa-arrow-right"></i></a>
-      </div>
+    <nav class="nav container">
+      <a class="brand" href="index.html"><img class="brand-logo" src="tee-visuals-logo.png" alt=""><span>Tee Visuals</span></a>
+      <a class="text-link" href="index.html#work"><i class="fa-solid fa-arrow-left"></i> Back to work</a>
     </nav>
   </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Independent graphic designer</p>
-        <h1>Bold ideas.<br><em>Beautiful brands.</em></h1>
-        <p class="hero-text">Visual identities, campaigns, and digital design to move your next big idea forward.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <i class="fa-solid fa-arrow-down"></i></a>
-          <a class="text-link" href="#about">About me <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-      </div>
-      <div class="hero-art hero-collage" aria-label="A collage of selected graphic design projects">
-        <img class="collage-image collage-back" src="Partners%20welcome%20Aboard%20(2).jpg" alt="">
-        <img class="collage-image collage-left" src="Ad%20photos%20Gacuti%20(1).jpg" alt="">
-        <img class="collage-image collage-right" src="Design%20Posters%20(1).jpg" alt="">
-        <img class="collage-image collage-front-left" src="Poster%20(1).jpg" alt="">
-        <img class="collage-image collage-front" src="Design%20Posters%20(3).jpg" alt="">
-        <div class="art-label">
-          <span>Selected work</span>
-          <strong>Graphic Design</strong>
-        </div>
-        <div class="art-index">01 / 08 COLLECTIONS</div>
-      </div>
-    </section>
-
-    <section class="collections-section" aria-labelledby="collections-title">
-      <div class="container">
-        <header class="collections-heading">
-          <div>
-            <p class="eyebrow">A few ways to explore</p>
-            <h2 id="collections-title">Find your next<br><em>favourite.</em></h2>
-          </div>
-          <a class="text-link" href="#work">All collections <i class="fa-solid fa-arrow-right"></i></a>
-        </header>
-        <div class="collection-tiles">
-          <a class="collection-tile" href="project.html?group=partners-logos&amp;title=Partner%20Logos">
-            <img src="Partners%20Logos%20(1).png" alt="">
-            <span class="collection-tile-copy"><strong>Brand identities</strong><small>Logos with a point of view</small></span>
-            <span class="collection-tile-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
-          </a>
-          <a class="collection-tile" href="project.html?group=ad-gacuti&amp;title=Ad%20Photos%20%E2%80%94%20Gacuti">
-            <img src="Ad%20photos%20Gacuti%20(1).jpg" alt="">
-            <span class="collection-tile-copy"><strong>Campaign visuals</strong><small>Ideas made impossible to miss</small></span>
-            <span class="collection-tile-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
-          </a>
-          <a class="collection-tile" href="project.html?group=design-posters&amp;title=Design%20Posters">
-            <img src="Design%20Posters%20(1).jpg" alt="">
-            <span class="collection-tile-copy"><strong>Poster design</strong><small>Bold work, made to be seen</small></span>
-            <span class="collection-tile-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
-          </a>
-          <a class="collection-tile" href="project.html?group=my-portraits&amp;title=My%20Portraits">
-            <img src="MY%20PORTRAITS/kenia0299.jpg" alt="">
-            <span class="collection-tile-copy"><strong>Portraits</strong><small>People, personality, presence</small></span>
-            <span class="collection-tile-arrow"><i class="fa-solid fa-arrow-up-right"></i></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="work-section" id="work">
-      <div class="container">
-        <header class="section-heading">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2>SELECTED WORK<br><em>made to move.</em></h2>
-          </div>
-          <a class="text-link" href="#contact">Start a project <i class="fa-solid fa-arrow-right"></i></a>
-        </header>
-
-        <div class="filters" role="tablist" aria-label="Filter projects">
-          <button class="filter active" type="button" data-filter="all" role="tab" aria-selected="true">All work</button>
-          <button class="filter" type="button" data-filter="branding" role="tab" aria-selected="false">Branding</button>
-          <button class="filter" type="button" data-filter="social" role="tab" aria-selected="false">Social media</button>
-          <button class="filter" type="button" data-filter="campaign" role="tab" aria-selected="false">Campaigns</button>
-          <button class="filter" type="button" data-filter="portraits" role="tab" aria-selected="false">Portraits</button>
-        </div>
-
-        <div class="project-grid" id="project-grid"></div>
-      </div>
-    </section>
-
-    <section class="about-section" id="about">
-      <div class="container about-grid">
-        <div class="about-portrait">
-          <img src="tee-visuals-about-portrait.jpg" alt="Tee Visuals independent graphic designer">
-        </div>
-        <div class="about-copy">
-          <p class="eyebrow">About the designer</p>
-          <h2>DESIGN THAT<br><em>moves people.</em></h2>
-          <p>I’m an independent graphic designer creating distinctive identities, campaigns, and digital visuals for ambitious businesses. Every project begins with your goals and ends with work that feels unmistakably yours. I’m open for collaborations and new creative partnerships.</p>
-          <div class="stats">
-            <div><strong>12+</strong><span>Brands served</span></div>
-            <div><strong>250+</strong><span>Projects delivered</span></div>
-            <div><strong>Open</strong><span>For collaboration</span></div>
-          </div>
-          <div class="client-list-wrap">
-            <h3>Brands I’ve worked with</h3>
-            <ul class="client-list" aria-label="Brands I’ve worked with">
-              <li><a href="https://www.instagram.com/bn_motors__/" target="_blank" rel="noopener noreferrer">BN Motors</a></li>
-              <li><a href="https://www.instagram.com/maishaopticals/" target="_blank" rel="noopener noreferrer">Maisha Opticals</a></li>
-              <li><a href="https://www.instagram.com/the___barbazza/" target="_blank" rel="noopener noreferrer">The Barbazza Barbershop</a></li>
-              <li><a href="https://www.instagram.com/elevanda_digital/" target="_blank" rel="noopener noreferrer">Elevanda Digital</a></li>
-              <li><a href="https://www.instagram.com/__cafedamour__/" target="_blank" rel="noopener noreferrer">Cafe Damour</a></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="services-section" id="services">
-      <div class="container">
-        <header class="section-heading">
-          <div>
-            <p class="eyebrow">The details matter</p>
-            <h2>Good design<br><em>works hard.</em></h2>
-          </div>
-        </header>
-        <div class="services-list">
-          <article><span>01</span><h3>Brand Identity</h3><p>Strategy, logo systems, typography, colour, and complete visual direction.</p><i class="fa-solid fa-arrow-right"></i></article>
-          <article><span>02</span><h3>Graphic Design</h3><p>Print and digital assets that communicate clearly and look exceptional.</p><i class="fa-solid fa-arrow-right"></i></article>
-          <article><span>03</span><h3>Social Campaigns</h3><p>Engaging promotional visuals designed for consistency and conversion.</p><i class="fa-solid fa-arrow-right"></i></article>
-          <article><span>04</span><h3>Art Direction</h3><p>Creative concepts that unite messaging, imagery, and brand experience.</p><i class="fa-solid fa-arrow-right"></i></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <p class="eyebrow">Have a project in mind?</p>
-        <h2>LET’S MOVE YOUR<br><em>next idea forward.</em></h2>
-        <div class="contact-links">
-          <a href="https://wa.me/250794096188" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-          <a href="https://www.instagram.com/tee_visuals._/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a>
-          <a href="https://www.behance.net/teevisuals" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-behance"></i> Behance</a>
-        </div>
-      </div>
+  <main>
+    <section class="project-page container">
+      <p class="eyebrow">Selected work</p>
+      <h1 id="project-title">Project</h1>
+      <div id="gallery"></div>
     </section>
   </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <a class="brand" href="#top"><img class="brand-logo" src="tee-visuals-logo.png" alt=""><span>TEE VISUALS</span></a>
-      <p>© 2026 Tee Visuals. All rights reserved.</p>
-      <div class="socials">
-        <a href="https://www.instagram.com/tee_visuals._/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.behance.net/teevisuals" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
-        <a href="https://wa.me/250794096188" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
-      </div>
-    </div>
-  </footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightbox-image" src="" alt="">
+  </div>
   <script src="portfolio.js"></script>
-  <script src="script.js"></script>
+  <script src="project.js"></script>
 </body>
 </html>
